@@ -190,7 +190,7 @@ function App() {
             </div>
           </div>
         )}
-        { loading && <h1>Loading...</h1>}
+        { loading && <h1>.............</h1>}
 
         <div style={{ marginTop: 12, color: '#777', fontSize: 12 }}>
           Data from Open‑Meteo. No API key required.
